@@ -42,7 +42,7 @@ _Based on ISO-29119-3._
 
 ---
 
-## 3. Test Conditions & Layers (what to test)
+## 3. Test Conditions (what to test)
 
 ### GBR-01 — Add game
 | ID | Condition                       | Expected Result                                | Layer | Status |
