@@ -1,4 +1,4 @@
-### Game Backlog — Requirements & User Stories
+# Game Backlog — Requirements & User Stories
 
 ## Functional Requirements
 
