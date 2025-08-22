@@ -1,81 +1,165 @@
-# Software Testing Leadership — with Júlio de Lima
-## Adapted Test Plan & Strategy
+# Create corrected Markdown with only a single "Status" column (✅/❌/❓ via 🟢/🔴/🟠)
+md = r"""# Software Testing Leadership — with Júlio de Lima
+## Adapted Test Plan & Strategy  
 _Based on ISO-29119-3._
 
-**Legend**
-- 🟢 **green** = tests passed
-- 🔴 **red** = tests failed
+**Legend**  
+- 🟢 **green** = tests passed  
+- 🔴 **red** = tests failed  
 - 🟠 **orange** = uncertain; discuss with the PO
-- ✅/**❌**/**❓** column mirrors the color status.
 
 ---
 
-### Estimate: Medium / 2. User Stories & Test Effort Estimates
+## 1. Epic & Overall Test Effort Estimate
 
-| Code | Description | Effort | Status | Mark |
-|:--|:--|:--|:--:|:--:|
-| GBR-01 | Add a new game to the backlog | low |  |  |
-| GBR-02 | Change status | low |  |  |
-| GBR-03 | Rate game | low |  |  |
-| GBR-04 | Edit game | low |  |  |
-| GBR-05 | Delete game | low |  |  |
-| GBR-06 | Prevent duplicates | low |  |  |
-| GBR-07 | Favorites | low |  |  |
-| GBR-08 | Favorites view | low |  |  |
-| GBR-09 | Played view | low |  |  |
-| GBR-10 | Currently Playing view | low |  |  |
-| GBR-11 | Backlog view | low |  |  |
-| GBR-12 | Profile: stats | medium |  |  |
-| GBR-13 | Profile: status donut | medium |  |  |
-| GBR-14 | Search | medium |  |  |
-| GBR-15 | Filter | medium |  |  |
-| GBR-16 | Sort | medium |  |  |
-| GBR-17 | Validation messages | low |  |  |
-| GBR-18 | Data storage | low |  |  |
-| GBR-19 | Profile: ratings distribution | medium |  |  |
-| GBR-20 | Status categories | medium |  |  |
+**Epic:** Game Backlog  
+**Estimate:** Medium
 
-### Estimate: Medium / 3. Test Conditions & Layers (what to test)
+---
 
-| ID | Condition | Expected Result | Layer | Status | Mark |
-|:--|:--|:--|:--|:--:|:--:|
-| 1 | Add a new game to the backlog | The game should appear on the backlog section | Web | 🟠 | ❓ |
-| 2 | Add a film title | Shouldn’t appear any result | Web | 🟠 | ❓ |
-| 3 | Be vague about the game title | ? | Web | 🟠 | ❓ |
+## 2. User Stories & Test Effort Estimates
 
-### GBR-01: Add game / GBR-02: Change status
+| Code   | Description                          | Effort  | Status |
+|:------:|--------------------------------------|:-------:|:-----:|
+| GBR-01 | Add a new game to the backlog        | Low     |       |
+| GBR-02 | Change status                        | Low     |       |
+| GBR-03 | Rate game                            | Low     |       |
+| GBR-04 | Edit game                            | Low     |       |
+| GBR-05 | Delete game                          | Low     |       |
+| GBR-06 | Prevent duplicates                   | Low     |       |
+| GBR-07 | Favorites                            | Low     |       |
+| GBR-08 | Favorites view                       | Low     |       |
+| GBR-09 | Played view                          | Low     |       |
+| GBR-10 | Currently Playing view               | Low     |       |
+| GBR-11 | Backlog view                         | Low     |       |
+| GBR-12 | Profile: stats                       | Medium  |       |
+| GBR-13 | Profile: status donut                | Medium  |       |
+| GBR-14 | Search                               | Medium  |       |
+| GBR-15 | Filter                               | Medium  |       |
+| GBR-16 | Sort                                 | Medium  |       |
+| GBR-17 | Validation messages                  | Low     |       |
+| GBR-18 | Data storage                         | Low     |       |
+| GBR-19 | Profile: ratings distribution        | Medium  |       |
+| GBR-20 | Status categories                    | Medium  |       |
 
-| ID | Condition | Expected Result | Layer | Status | Mark |
-|:--|:--|:--|:--|:--:|:--:|
-| 1 | Move a game from backlog to playing | The game should disappear from the backlog and appear on playing section | Web | 🟢 | ✅ |
+---
 
-### GBR-02: Change status / GBR-03: Rate game
+## 3. Test Conditions & Layers (what to test)
 
-| ID | Condition | Expected Result | Layer | Status | Mark |
-|:--|:--|:--|:--|:--:|:--:|
-| 1 | Rate a game with 4 stars | The game should show 4 stars | Web | 🔴 | ❌ |
+### GBR-01 — Add game
+| ID | Condition                       | Expected Result                                | Layer | Status |
+|:--:|---------------------------------|------------------------------------------------|:-----:|:-----:|
+| 1  | Add a new game to the backlog   | Game appears in the Backlog section            | Web   | 🟠 |
+| 2  | Add a film title                | No results should appear                       | Web   | 🟠 |
+| 3  | Be vague about the game title   | —                                              | Web   | 🟠 |
 
-### GBR-03: Rate game / GBR-04: Edit game
+### GBR-02 — Change status
+| ID | Condition                              | Expected Result                                                                      | Layer | Status |
+|:--:|----------------------------------------|--------------------------------------------------------------------------------------|:-----:|:-----:|
+| 1  | Move a game from Backlog to Playing    | Game disappears from Backlog and appears in Playing                                  | Web   | 🟢 |
 
-| ID | Condition | Expected Result | Layer | Status | Mark |
-|:--|:--|:--|:--|:--:|:--:|
-| 1 | Change a rating from 4 to 1 star | The game should show 1 star instead of 4 | Web | 🟢 | ✅ |
+### GBR-03 — Rate game
+| ID | Condition                 | Expected Result                | Layer | Status |
+|:--:|---------------------------|--------------------------------|:-----:|:-----:|
+| 1  | Rate a game with 4 stars  | Game shows 4 stars             | Web   | 🔴 |
 
-### GBR-04: Edit game / GBR-05: Delete game
+### GBR-04 — Edit game
+| ID | Condition                             | Expected Result                        | Layer | Status |
+|:--:|---------------------------------------|----------------------------------------|:-----:|:-----:|
+| 1  | Change rating from 4 to 1 star        | Game shows 1 star instead of 4         | Web   | 🟢 |
 
-| ID | Condition | Expected Result | Layer | Status | Mark |
-|:--|:--|:--|:--|:--:|:--:|
-| 1 | Delete a game from any section | A confirmation modal should appear; after confirming, the game should disappear | Web | 🟢 | ✅ |
+### GBR-05 — Delete game
+| ID | Condition                      | Expected Result                                                        | Layer | Status |
+|:--:|--------------------------------|------------------------------------------------------------------------|:-----:|:-----:|
+| 1  | Delete a game from any section | Confirmation modal appears; after confirming, the game disappears      | Web   | 🟢 |
 
-### GBR-05: Delete game / GBR-06: Prevent duplicates
+### GBR-06 — Prevent duplicates
+| ID | Condition                          | Expected Result                     | Layer | Status |
+|:--:|------------------------------------|-------------------------------------|:-----:|:-----:|
+| 1  | Add a repeated game to the backlog | Repeated game cannot be added       | Web   | 🟢 |
 
-| ID | Condition | Expected Result | Layer | Status | Mark |
-|:--|:--|:--|:--|:--:|:--:|
-| 1 | Add a repeated game to the backlog | A repeated game shouldn’t be added | Web | 🟢 | ✅ |
+### GBR-07 — Favorites
+| ID | Condition                             | Expected Result                                                                  | Layer | Status |
+|:--:|---------------------------------------|----------------------------------------------------------------------------------|:-----:|:-----:|
+| 1  | Add a Played game to Favorites        | It appears in Favorites and remains in Played                                    | Web   | 🟢 |
+| 2  | Add a Backlog game to Favorites       | It appears in Favorites and disappears from Backlog                              | Web   | 🟢 |
 
-### GBR-06: Prevent duplicates / GBR-07: Favorites
+### GBR-08 — Favorites / Played / Playing / Backlog views
+| ID | Condition                                                                 | Expected Result                                  | Layer | Status |
+|:--:|---------------------------------------------------------------------------|--------------------------------------------------|:-----:|:-----:|
+| 1  | Verify if games in each section were actually selected for that section   | Backlog/Playing/Played/Favorites show correct status | Web | 🟢 |
 
-| ID | Condition | Expected Result | Layer | Status | Mark |
-|:--|:--|:--|:--|:--:|:--:|
-| 1 | Add a played game to favorites | It should appear in favorites and stay on played | Web | 🟢 | ✅ |
-| 2 | Add a backlog game to favorites | It should appear in
+### GBR-09 — Charts / Donut Ratings
+| ID | Condition                                                      | Expected Result                     | Layer | Status |
+|:--:|----------------------------------------------------------------|-------------------------------------|:-----:|:-----:|
+| 1  | Check if charts show the correct number per section            | Numbers match the actual counts     | Web   | 🟢 |
+
+### GBR-10 — Search
+| ID | Condition                                | Expected Result                                             | Layer | Status |
+|:--:|------------------------------------------|-------------------------------------------------------------|:-----:|:-----:|
+| 1  | Search for a game in any section         | The game appears                                            | Web   | 🟢 |
+| 2  | Search for a game that doesn’t exist     | Nothing appears                                             | Web   | 🟢 |
+| 3  | Search by partial name                   | “The Last of Us” appears when searching only for “Last”     | Web   | 🟢 |
+
+### GBR-11 — Filter / Sort
+| ID | Condition                   | Expected Result                                        | Layer | Status |
+|:--:|-----------------------------|--------------------------------------------------------|:-----:|:-----:|
+| 1  | Sort by last added          | Most recently added games appear first                 | Web   | 🟢 |
+| 2  | Sort by rating              | Highest-rated games appear first                       | Web   | 🟢 |
+| 3  | Sort by name                | Games appear A–Z                                       | Web   | 🟢 |
+
+---
+
+## 4. Exploratory Testing Missions
+
+| Type | Test | Expected Result | Result | Status |
+|:--|:--|:--|:--|:--:|
+| Exploratory | Explore adding games — Testing Wisdom (taking the opposite approach) | Discover if the software handles actions contrary to the business rules |  |  |
+| Exploratory | Explore adding games — CRUD | Discover whether data is being persisted and listed correctly |  |  |
+
+---
+
+## 5. Non-Functional Tests
+
+### Usability
+| Type           | Test                                           | Expected Result                          | Result | Status |
+|:--------------:|------------------------------------------------|------------------------------------------|:------|:-----:|
+| Responsiveness | Verify UI adapts to different screen sizes     | Should adapt well for desktop            | Adapted well for desktop, tablet, and laptop, but broke at all mobile resolutions. | 🔴 |
+
+---
+
+## 6. Test Automation
+
+| ID | Condition                                | Expected Result                                                        | Layer | Status |
+|:--:|------------------------------------------|------------------------------------------------------------------------|:-----:|:-----:|
+| 1  | Add a new game to the backlog            | Game appears in the Backlog section                                    | Web   | 🟢 |
+| 2  | Move a game from Backlog to Playing      | Game disappears from Backlog and appears in Playing                     | Web   | 🟢 |
+| 3  | Rate a game with 4 stars                 | Game shows 4 stars                                                     | Web   | 🟢 |
+| 4  | Delete a game from any section           | Confirmation modal appears; after confirming, the game disappears      | Web   | 🟢 |
+| 5  | Search for a game in any section         | The game appears                                                       | Web   | 🟢 |
+
+---
+
+## 7. Test Data Mapping
+
+| Data                                                          | Type         | Owner              | Status |
+|---------------------------------------------------------------|--------------|--------------------|:-----:|
+| Environment variable with IGDB API keys to fetch game data    | Configuration| Matheus Nascimento | 🟢 |
+
+---
+
+## 8. Known Defects
+
+| ID | Defect                                              | Layer | Status |
+|:--:|-----------------------------------------------------|:-----:|:-----:|
+| 1  | Cover art does not match the searched game name     | Web   | 🟢 |
+| 2  | Layout breaks in buttons or information blocks      | Web   | 🟢 |
+| 3  | Duplicate games                                     | Web   | 🟢 |
+
+---
+
+_Material extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
+"""
+with open('/mnt/data/test-plan-wiki.md', 'w', encoding='utf-8') as f:
+    f.write(md)
+print('/mnt/data/test-plan-wiki.md')
