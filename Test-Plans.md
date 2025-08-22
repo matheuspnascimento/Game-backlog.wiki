@@ -172,4 +172,4 @@ _Based on ISO-29119-3._
 
 ---
 
-_Template of the material extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
+_Template extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
