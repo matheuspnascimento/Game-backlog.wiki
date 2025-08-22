@@ -17,28 +17,28 @@ _Based on ISO-29119-3._
 
 ## 2. User Stories & Test Effort Estimates
 
-| Code   | Description                          | Effort  | Status |
-|:------:|--------------------------------------|:-------:|:-----:|
-| GBR-01 | Add a new game to the backlog        | Low     |       |
-| GBR-02 | Change status                        | Low     |       |
-| GBR-03 | Rate game                            | Low     |       |
-| GBR-04 | Edit game                            | Low     |       |
-| GBR-05 | Delete game                          | Low     |       |
-| GBR-06 | Prevent duplicates                   | Low     |       |
-| GBR-07 | Favorites                            | Low     |       |
-| GBR-08 | Favorites view                       | Low     |       |
-| GBR-09 | Played view                          | Low     |       |
-| GBR-10 | Currently Playing view               | Low     |       |
-| GBR-11 | Backlog view                         | Low     |       |
-| GBR-12 | Profile: stats                       | Medium  |       |
-| GBR-13 | Profile: status donut                | Medium  |       |
-| GBR-14 | Search                               | Medium  |       |
-| GBR-15 | Filter                               | Medium  |       |
-| GBR-16 | Sort                                 | Medium  |       |
-| GBR-17 | Validation messages                  | Low     |       |
-| GBR-18 | Data storage                         | Low     |       |
-| GBR-19 | Profile: ratings distribution        | Medium  |       |
-| GBR-20 | Status categories                    | Medium  |       |
+| Code   | Description                          | Effort  |
+|:------:|--------------------------------------|:-------:|
+| GBR-01 | Add a new game to the backlog        | Low     |  
+| GBR-02 | Change status                        | Low     |
+| GBR-03 | Rate game                            | Low     |
+| GBR-04 | Edit game                            | Low     |
+| GBR-05 | Delete game                          | Low     |
+| GBR-06 | Prevent duplicates                   | Low     |
+| GBR-07 | Favorites                            | Low     |
+| GBR-08 | Favorites view                       | Low     |
+| GBR-09 | Played view                          | Low     |
+| GBR-10 | Currently Playing view               | Low     |
+| GBR-11 | Backlog view                         | Low     |
+| GBR-12 | Profile: stats                       | Medium  |
+| GBR-13 | Profile: status donut                | Medium  |
+| GBR-14 | Search                               | Medium  |
+| GBR-15 | Filter                               | Medium  |
+| GBR-16 | Sort                                 | Medium  |
+| GBR-17 | Validation messages                  | Low     |
+| GBR-18 | Data storage                         | Low     |
+| GBR-19 | Profile: ratings distribution        | Medium  |
+| GBR-20 | Status categories                    | Medium  |
 
 ---
 
