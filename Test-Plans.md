@@ -1,5 +1,3 @@
-# Create corrected Markdown with only a single "Status" column (✅/❌/❓ via 🟢/🔴/🟠)
-md = r"""# Software Testing Leadership — with Júlio de Lima
 ## Adapted Test Plan & Strategy  
 _Based on ISO-29119-3._
 
