@@ -4,7 +4,7 @@ _Based on ISO-29119-3._
 **Legend**  
 - 🟢 **green** = tests passed  
 - 🔴 **red** = tests failed  
-- 🟠 **orange** = uncertain; discuss with the PO
+- 🟠 **orange** = flaky tests; discuss with the PO
 
 ---
 
