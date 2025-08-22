@@ -122,10 +122,14 @@ _Based on ISO-29119-3._
 
 ## 4. Exploratory Testing Missions
 
-| Type | Test | Expected Result | Result | Status |
-|:--|:--|:--|:--|:--:|
-| Exploratory | Explore adding games — Testing Wisdom (taking the opposite approach) | Discover if the software handles actions contrary to the business rules |  |  |
-| Exploratory | Explore adding games — CRUD | Discover whether data is being persisted and listed correctly |  |  |
+- **Explore adding games**  
+  - Heuristic: **Testing Wisdom** — focus on **Opposite Approach**  
+  - Goal: Discover whether the product handles actions that violate business rules
+
+- **Explore adding games**  
+  - Heuristic: **CRUD**  
+  - Goal: Verify data is persisted and listed correctly
+
 
 ---
 
