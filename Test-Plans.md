@@ -1,4 +1,3 @@
-# Software Testing Leadership — with Júlio de Lima  
 ## Adapted Test Plan & Strategy  
 _Based on ISO-29119-3._
 
@@ -173,4 +172,4 @@ _Based on ISO-29119-3._
 
 ---
 
-_Material extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
+_Template of the material extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
