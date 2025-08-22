@@ -106,6 +106,18 @@ _Based on ISO-29119-3._
 | 2  | Sort by rating              | Highest-rated games appear first                       | Web   | 🟢 |
 | 3  | Sort by name                | Games appear A–Z                                       | Web   | 🟢 |
 
+### GBR-12 — Message validation
+| ID | Condition                                               | Expected Result                                   | Layer | Status |
+|:--:|---------------------------------------------------------|---------------------------------------------------|:-----:|:-----:|
+| 1  | Search for a game that doesn’t exist                    | Should return a message that the game is not listed | Web | 🟠 |
+| 2  | Delete a game from any section                          | A confirmation box should appear and the game should disappear after that | Web | 🟢 |
+| 3  | Add a game that is already added to any section         | Should appear a message saying the game is already added | Web | 🔴 |
+
+### GBR-13 — Data Storage
+| ID | Condition                                                       | Expected Result          | Layer | Status |
+|:--:|-----------------------------------------------------------------|--------------------------|:-----:|:-----:|
+| 1  | Add games and restart the application to see if data persists   | The data should persist | Web   | 🟢 |
+| 2  | Reset the cookies and see if the data is lost                   | All the data is lost    | Web   | 🟢 |
 ---
 
 ## 4. Exploratory Testing Missions
