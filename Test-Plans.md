@@ -79,7 +79,7 @@ _Based on ISO-29119-3._
 ### GBR-07 — Favorites
 | ID | Condition                             | Expected Result                                                                  | Layer | Status |
 |:--:|---------------------------------------|----------------------------------------------------------------------------------|:-----:|:-----:|
-| 1  | Add a Played game to Favorites        | It appears in Favorites and remains in Played                                    | Web   | 🟢 |
+| 1  | Add a Played game to Favorites        | It appears in Favorites and remains in Played                                    | Web   | 🔴 |
 | 2  | Add a Backlog game to Favorites       | It appears in Favorites and disappears from Backlog                              | Web   | 🟢 |
 
 ### GBR-08 — Favorites / Played / Playing / Backlog views
