@@ -59,7 +59,7 @@ _Based on ISO-29119-3._
 ### GBR-03 — Rate game
 | ID | Condition                 | Expected Result                | Layer | Status |
 |:--:|---------------------------|--------------------------------|:-----:|:-----:|
-| 1  | Rate a game with 4 stars  | Game shows 4 stars             | Web   | 🔴 |
+| 1  | Rate a game with 4 stars  | Game shows 4 stars             | Web   | 🟢 |
 
 ### GBR-04 — Edit game
 | ID | Condition                             | Expected Result                        | Layer | Status |
