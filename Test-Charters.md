@@ -1,4 +1,4 @@
-## Test Charter — Contrary Approach
+## Contrary Approach
 
 *Modeling, Documentation, and Test Execution
 
