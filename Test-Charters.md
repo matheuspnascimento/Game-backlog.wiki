@@ -5,7 +5,6 @@
 > **Session Report**  
 > Inspired by John Bach’s Session-Based Test Management (2001).
 
-## Session Data
 | Start Date & Time     | Tester               | Module   |
 |-----------------------|----------------------|----------|
 | August 22, 2025 13:55 | Matheus Nascimento   | Add game |
