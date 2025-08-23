@@ -1,8 +1,5 @@
-# Test Case
-
 | Standard | ISO-29119-3 |
 |---|---|
-| Course | Modeling, Documentation, and Test Execution — with Júlio de Lima |
 
 ## ID 1 — Add a new game to the backlog
 
