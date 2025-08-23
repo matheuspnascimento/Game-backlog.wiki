@@ -1,6 +1,6 @@
 ## Contrary Approach
 
-*Modeling, Documentation, and Test Execution
+> Modeling, Documentation, and Test Execution
 
 > **Session Report**  
 > Inspired by John Bach’s Session-Based Test Management (2001).
