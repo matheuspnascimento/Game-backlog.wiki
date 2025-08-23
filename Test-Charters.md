@@ -37,4 +37,4 @@
 
 ---
 
-Extracted from the course *Modeling, Documentation, and Test Execution* with Júlio de Lima. Learn more at https://www.juliodelima.com.br/.
+Template extrated from the course *Modeling, Documentation, and Test Execution* with Júlio de Lima. Learn more at https://www.juliodelima.com.br/.
