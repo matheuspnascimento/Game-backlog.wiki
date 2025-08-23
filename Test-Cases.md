@@ -2,7 +2,6 @@
 
 | Standard | ISO-29119-3 |
 |---|---|
-| Course | Modeling, Documentation, and Test Execution — with Júlio de Lima |
 
 | Field | Value |
 |---|---|
