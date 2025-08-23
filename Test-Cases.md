@@ -8,6 +8,7 @@
 | **Priority** | High |
 | **Traceability** | GBR-01 |
 | **Pre-Conditions** | Have the system running locally with the IGDB API keys. |
+
 | Step | Action | Expected Results |
 |---|---|---|
 | 1 | Click **Add Game** | The modal to enter the game information should appear. |
