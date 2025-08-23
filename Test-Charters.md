@@ -40,8 +40,6 @@ Template extrated from the course *Modeling, Documentation, and Test Execution* 
 
 ## Second Test Charter - CRUD
 
-*Modeling, Documentation, and Test Execution — with Júlio de Lima*
-
 > **Session Report**  
 > Inspired by John Bach’s Session-Based Test Management (2001).
 
