@@ -1,4 +1,4 @@
-## Contrary Approach
+## First Test Charter - Contrary Approach
 
 > Modeling, Documentation, and Test Execution
 
