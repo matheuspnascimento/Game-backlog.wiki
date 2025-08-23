@@ -19,10 +19,10 @@
 
 ## Notes*
 - (I) Typing the number **4** returned the expansion “**The Sims 4 business & hobbies**”.
-- (I) Repeatedly entering “**Assassin’s Creed**” returned multiple identical results for a cover containing three games — “**Valhalla, Odyssey, and Origins**” (likely a bundle).
-- (I) Adding “**Kill Bill**” returned an item without a cover image. There may be an underground game by that name. Entering names of TV series returned nothing.
-- Adding movie titles that also have games with the same name caused the system to return a game that contains that name.
-- Entering random strings with special characters like “**!@#$%**” or numbers like “**542524**” sometimes returned an empty cover with that title.
+- (R) Repeatedly entering “**Assassin’s Creed**” returned multiple identical results for a cover containing three games — “**Valhalla, Odyssey, and Origins**” (likely a bundle).
+- (R) Adding “**Kill Bill**” returned an item without a cover image. There may be an underground game by that name. Entering names of TV series returned nothing.
+- (I) Adding movie titles that also have games with the same name caused the system to return a game that contains that name.
+- (R) Entering random strings with special characters like “**!@#$%**” or numbers like “**542524**” sometimes returned an empty cover with that title.
 
 \* Entries can be (I)nformation or (R)isk.
 
