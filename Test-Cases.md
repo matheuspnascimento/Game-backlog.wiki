@@ -1,8 +1,6 @@
 | Standard | ISO-29119-3 |
 |---|---|
 
-## ID 1 — Add a new game to the backlog
-
 | Field | Value |
 |---|---|
 | **ID** | 1 |
@@ -29,8 +27,6 @@
 
 ---
 
-## ID 2 — Change game status
-
 | Field | Value |
 |---|---|
 | **ID** | 2 |
@@ -54,8 +50,6 @@
 | — |
 
 ---
-
-## ID 3 — Rate game
 
 | Field | Value |
 |---|---|
