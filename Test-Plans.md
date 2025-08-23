@@ -173,7 +173,3 @@ _Based on ISO-29119-3._
 ---
 
 _Material template extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
-"""
-with open('/mnt/data/test-plan-wiki.md', 'w', encoding='utf-8') as f:
-    f.write(md)
-print('/mnt/data/test-plan-wiki.md')
