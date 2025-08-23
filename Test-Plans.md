@@ -156,23 +156,23 @@ _Based on ISO-29119-3._
 
 ## 7. Test Data Mapping
 
-| Data                                                          | Type         | Owner              | Status |
-|---------------------------------------------------------------|--------------|--------------------|:-----:|
-| Environment variable with IGDB API keys to fetch game data    | Configuration| Matheus Nascimento | 🟢 |
+| Data                                                          | Type         | Owner              |
+|---------------------------------------------------------------|--------------|--------------------|
+| Environment variable with IGDB API keys to fetch game data    | Configuration| Matheus Nascimento |
 
 ---
 
 ## 8. Known Defects
 
-| ID | Defect                                              | Layer | Status |
-|:--:|-----------------------------------------------------|:-----:|:-----:|
-| 1  | Cover art does not match the searched game name     | Web   | 🟢 |
-| 2  | Layout breaks in buttons or information blocks      | Web   | 🟢 |
-| 3  | Duplicate games                                     | Web   | 🟢 |
+| ID | Defect                                              | Layer |
+|:--:|-----------------------------------------------------|:-----:|
+| 1  | Cover art does not match the searched game name     | Web   |
+| 2  | Layout breaks in buttons or information blocks      | Web   |
+| 3  | Duplicate games                                     | Web   |
 
 ---
 
-_Material extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
+_Material template extracted from the course **Software Testing Leadership** with Júlio de Lima. Learn more at www.juliodelima.com.br._
 """
 with open('/mnt/data/test-plan-wiki.md', 'w', encoding='utf-8') as f:
     f.write(md)
