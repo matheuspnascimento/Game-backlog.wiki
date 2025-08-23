@@ -1,5 +1,8 @@
+# Test Case
+
 | Standard | ISO-29119-3 |
 |---|---|
+| Course | Modeling, Documentation, and Test Execution — with Júlio de Lima |
 
 | Field | Value |
 |---|---|
@@ -16,7 +19,7 @@
 | 3 | Choose which category I want | The button should reflect my choice. |
 | 4 | Give a rating (optional) | The stars should reflect my choice. |
 | 5 | Click **Confirm** | The added game should appear in the backlog. |
-|---|
+
 | Post-Conditions |
 |---|
 | The added game should appear in the backlog with the cover art matching the entered title. |
