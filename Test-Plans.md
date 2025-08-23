@@ -47,9 +47,9 @@ _Based on ISO-29119-3._
 ### GBR-01 — Add game
 | ID | Condition                       | Expected Result                                | Layer | Status |
 |:--:|---------------------------------|------------------------------------------------|:-----:|:-----:|
-| 1  | Add a new game to the backlog   | Game appears in the Backlog section            | Web   | 🟠 |
-| 2  | Add a film title                | No results should appear                       | Web   | 🟠 |
-| 3  | Be vague about the game title   | —                                              | Web   | 🟠 |
+| 1  | Add a new game to the backlog   | Game appears in the Backlog section            | Web   | 🟢🟠 |
+| 2  | Add a film title                | No results should appear                       | Web   | 🟢🟠 |
+| 3  | Be vague about the game title   | —                                              | Web   | 🟢🟠 |
 
 ### GBR-02 — Change status
 | ID | Condition                              | Expected Result                                                                      | Layer | Status |
@@ -138,7 +138,7 @@ _Based on ISO-29119-3._
 ### Usability
 | Type           | Test                                           | Expected Result                          | Result | Status |
 |:--------------:|------------------------------------------------|------------------------------------------|:------|:-----:|
-| Responsiveness | Verify UI adapts to different screen sizes     | Should adapt well for desktop            | Adapted well for desktop, tablet, and laptop, but broke at all mobile resolutions. | 🔴 |
+| Responsiveness | Verify UI adapts to different screen sizes     | Should adapt well for desktop            | Adapted well for desktop, tablet, and laptop, but broke at all mobile resolutions. | 🟢🟠 |
 
 ---
 
