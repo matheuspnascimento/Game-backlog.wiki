@@ -1,6 +1,6 @@
-# Test Charter — Contrary Approach
+## Test Charter — Contrary Approach
 
-*Modeling, Documentation, and Test Execution — with Júlio de Lima*
+*Modeling, Documentation, and Test Execution
 
 > **Session Report**  
 > Inspired by John Bach’s Session-Based Test Management (2001).
