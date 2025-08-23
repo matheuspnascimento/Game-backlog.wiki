@@ -36,7 +36,7 @@
 
 ---
 
-Template extrated from the course *Modeling, Documentation, and Test Execution* with Júlio de Lima. Learn more at https://www.juliodelima.com.br/.
+Template extracted from the course *Modeling, Documentation, and Test Execution* with Júlio de Lima. Learn more at https://www.juliodelima.com.br/.
 
 ## Second Test Charter - CRUD
 
@@ -73,5 +73,5 @@ Template extrated from the course *Modeling, Documentation, and Test Execution* 
 
 ---
 
-Extracted from the course *Modeling, Documentation, and Test Execution* with Júlio de Lima. Learn more at https://www.juliodelima.com.br/.
+Template extracted from the course *Modeling, Documentation, and Test Execution* with Júlio de Lima. Learn more at https://www.juliodelima.com.br/.
 
